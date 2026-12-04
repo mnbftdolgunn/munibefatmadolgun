@@ -1,0 +1,23 @@
+p { 
+    color: #1d2d44;
+}
+
+/* yorum satırı herhangi etkisi yok*/
+
+body {background-color: #f0ebd8;}
+
+h1{ 
+    color: #f0ebd8;
+    background-color: #3e5c76;
+    text-align: center;
+}    
+    img {
+        width: 30%;
+        height: auto;
+        border: solid 5px #3e5c76;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 5%;
+
+}
